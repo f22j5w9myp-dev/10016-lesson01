@@ -6,5 +6,9 @@ void setup() {
 
 void loop() {
   // put your main code here, to run repeatedly:
-  delay(10); // this speeds up the simulation
+  digitalWrite(LED_PIN, HIGH);
+  delay(1000); // this speeds up the simulation
+
+  digitalWrite(LED_PIN, LOW);
+  delay(1000); 
 }
